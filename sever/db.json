@@ -1,0 +1,925 @@
+{
+  "users": [
+    {
+      "id": "493e",
+      "email": "phuloinguyen87@gmail.com",
+      "code": "123",
+      "firstName": "Phú Lợi",
+      "lastName": "Nguyễn",
+      "password": "Phuloi2171024",
+      "birthDate": "17/10/2004"
+    },
+    {
+      "id": "a3d8",
+      "email": "loi@123",
+      "code": "123",
+      "firstName": "Lợi",
+      "lastName": "Phú",
+      "password": "123",
+      "birthDate": "17/10/2002"
+    }
+  ],
+  "products": [
+    {
+      "id": "2",
+      "name": "Nike Air Max",
+      "price": 7000000000,
+      "quantity": 50,
+      "enable": false,
+      "images": [
+        "giay2.png",
+        "giay3.png",
+        "giay4.png"
+      ],
+      "description": "Nike Air Max siêu nhẹ, phù hợp tập luyện và đi chơi.",
+      "idcate": 2,
+      "gender": "men",
+      "colors": [
+        "giay2.png",
+        "giay6.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "details": {
+        "style": "AMX-001",
+        "origin": "Vietnam"
+      },
+      "status": true
+    },
+    {
+      "id": "3",
+      "idcate": 3,
+      "name": "Adidas UltraBoost",
+      "price": 2200000,
+      "enable": true,
+      "gender": "women",
+      "images": [
+        "giay3.png",
+        "giay4.png"
+      ],
+      "colors": [
+        "giay3.png",
+        "giay7.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": false
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Adidas UltraBoost êm ái cho chạy bộ và thể thao.",
+      "details": {
+        "style": "UB-003",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 100
+    },
+    {
+      "id": "4",
+      "idcate": 4,
+      "name": "Puma RS-X",
+      "price": 7000000000,
+      "enable": false,
+      "gender": "men",
+      "images": [
+        "giay4.png",
+        "giay5.png"
+      ],
+      "colors": [
+        "giay4.png",
+        "giay8.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Puma RS-X năng động, phong cách đường phố.",
+      "details": {
+        "style": "RSX-010",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 8
+    },
+    {
+      "id": "5",
+      "idcate": 5,
+      "name": "Reebok Classic",
+      "price": 1200000,
+      "enable": true,
+      "gender": "men",
+      "images": [
+        "giay5.png",
+        "giay6.png"
+      ],
+      "colors": [
+        "giay5.png",
+        "giay9.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": false
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Reebok Classic thanh lịch, hợp thời trang.",
+      "details": {
+        "style": "RC-05",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "6",
+      "idcate": 6,
+      "name": "Converse Chuck Taylor",
+      "price": 1000000,
+      "enable": false,
+      "gender": "men",
+      "images": [
+        "giay6.png",
+        "giay7.png"
+      ],
+      "colors": [
+        "giay6.png",
+        "giay10.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Converse Chuck Taylor cổ điển, dễ phối đồ.",
+      "details": {
+        "style": "CT-101",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "7",
+      "idcate": 7,
+      "name": "Vans Old Skool",
+      "price": 1050000,
+      "enable": true,
+      "gender": "men",
+      "images": [
+        "giay7.png",
+        "giay8.png"
+      ],
+      "colors": [
+        "giay7.png",
+        "giay11.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Vans Old Skool năng động, dễ phối đồ street style.",
+      "details": {
+        "style": "VS-110",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 0
+    },
+    {
+      "id": "8",
+      "idcate": 8,
+      "name": "Nike Revolution 5",
+      "price": 900000,
+      "enable": true,
+      "gender": "women",
+      "images": [
+        "giay8.png",
+        "giay9.png"
+      ],
+      "colors": [
+        "giay8.png",
+        "giay12.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": false
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Nike Revolution 5 nhẹ nhàng, phù hợp chạy bộ.",
+      "details": {
+        "style": "NR-5",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "9",
+      "idcate": 9,
+      "name": "Adidas Gazelle",
+      "price": 1300000,
+      "enable": false,
+      "gender": "men",
+      "images": [
+        "giay9.png",
+        "giay10.png"
+      ],
+      "colors": [
+        "giay9.png",
+        "giay13.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Adidas Gazelle cổ điển, phối đồ dễ dàng.",
+      "details": {
+        "style": "AG-01",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "10",
+      "idcate": 10,
+      "name": "Puma Cali",
+      "price": 1400000,
+      "enable": true,
+      "gender": "women",
+      "images": [
+        "giay10.png",
+        "giay11.png"
+      ],
+      "colors": [
+        "giay10.png",
+        "giay14.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": false
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Puma Cali nữ tính, thời trang.",
+      "details": {
+        "style": "PC-202",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "11",
+      "idcate": 7,
+      "name": "Reebok Nano X",
+      "price": 1500000,
+      "enable": false,
+      "gender": "men",
+      "images": [
+        "giay11.png",
+        "giay12.png"
+      ],
+      "colors": [
+        "giay11.png",
+        "giay15.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Reebok Nano X cho tập luyện chuyên nghiệp.",
+      "details": {
+        "style": "RNX-11",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "12",
+      "idcate": 8,
+      "name": "New Balance 574",
+      "price": 1250000,
+      "enable": true,
+      "gender": "men",
+      "images": [
+        "giay12.png",
+        "giay13.png"
+      ],
+      "colors": [
+        "giay12.png",
+        "giay16.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "New Balance 574 bền bỉ, dễ phối đồ.",
+      "details": {
+        "style": "NB-574",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "13",
+      "idcate": 9,
+      "name": "Asics Gel-Kayano",
+      "price": 2500000,
+      "enable": false,
+      "gender": "women",
+      "images": [
+        "giay13.png",
+        "giay14.png"
+      ],
+      "colors": [
+        "giay13.png",
+        "giay17.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Asics Gel-Kayano chuyên cho chạy bộ đường dài.",
+      "details": {
+        "style": "AGK-01",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "14",
+      "idcate": 11,
+      "name": "Saucony Ride",
+      "price": 1900000,
+      "enable": true,
+      "gender": "women",
+      "images": [
+        "giay14.png",
+        "giay15.png"
+      ],
+      "colors": [
+        "giay14.png",
+        "giay18.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Saucony Ride siêu nhẹ, hỗ trợ chạy bộ.",
+      "details": {
+        "style": "SR-01",
+        "origin": "Vietnam"
+      },
+      "status": false,
+      "quantity": 8
+    },
+    {
+      "id": "15",
+      "idcate": 10,
+      "name": "Mizuno Wave Rider",
+      "price": 2100000,
+      "enable": true,
+      "gender": "women",
+      "images": [
+        "giay15.png",
+        "giay16.png"
+      ],
+      "colors": [
+        "giay15.png",
+        "giay19.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": false
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Mizuno Wave Rider êm ái cho chạy bộ.",
+      "details": {
+        "style": "MWR-01",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "1764687069019",
+      "idcate": 1,
+      "name": "aa",
+      "price": 20000000,
+      "enable": true,
+      "gender": "women",
+      "images": [
+        "giay6.png",
+        "default.png",
+        "default.png"
+      ],
+      "colors": [
+        "giay6.png",
+        "default.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "Không có mô tả",
+      "details": {
+        "style": "AMX-001",
+        "origin": "Vietnam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "id": "1764692205841",
+      "idcate": 11,
+      "name": "1123efsa",
+      "price": 3000000,
+      "enable": true,
+      "gender": "women",
+      "images": [
+        "giay6.png",
+        "giay7.png",
+        "giay8.png"
+      ],
+      "colors": [
+        "jumpoman.png",
+        "nikelogo.png"
+      ],
+      "sizes": [
+        {
+          "label": "EU 35.5",
+          "enable": true
+        },
+        {
+          "label": "EU 36.5",
+          "enable": true
+        },
+        {
+          "label": "EU 38",
+          "enable": true
+        },
+        {
+          "label": "EU 39",
+          "enable": true
+        },
+        {
+          "label": "EU 40.5",
+          "enable": true
+        },
+        {
+          "label": "EU 42",
+          "enable": true
+        }
+      ],
+      "description": "thêm dô",
+      "details": {
+        "style": "kiểu mới",
+        "origin": "VIệt nam"
+      },
+      "status": true,
+      "quantity": 80
+    },
+    {
+      "name": "Giày mới thêm",
+      "price": 1000000,
+      "quantity": -2,
+      "images": [
+        "giay33.png",
+        "giay32.png",
+        "giay31.png"
+      ],
+      "idcate": 11,
+      "enable": true,
+      "id": "1765178124027"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "idcate": 1,
+      "name": "Life",
+      "slug": "life",
+      "description": "Các sản phẩm giày ",
+      "image": "/img/categories/lifestyle.png",
+      "is_active": true
+    },
+    {
+      "idcate": 2,
+      "name": "Jordan",
+      "slug": "jordan",
+      "description": "Dòng giày và trang phục Jordan nổi tiếng",
+      "image": "/img/categories/jordan.png",
+      "is_active": true,
+      "id": "2"
+    },
+    {
+      "idcate": 3,
+      "name": "Running",
+      "slug": "running",
+      "description": "Giày và trang phục dành cho chạy bộ",
+      "image": "/img/categories/running.png",
+      "is_active": true,
+      "id": "3"
+    },
+    {
+      "idcate": 4,
+      "name": "Football",
+      "slug": "football",
+      "description": "Giày và trang phục dành cho bóng đá",
+      "image": "/img/categories/football.png",
+      "is_active": true,
+      "id": "4"
+    },
+    {
+      "idcate": 5,
+      "name": "Basketball",
+      "slug": "basketball",
+      "description": "Dành cho các vận động viên bóng rổ và người yêu bóng rổ",
+      "image": "/img/categories/basketball.png",
+      "is_active": true,
+      "id": "5"
+    },
+    {
+      "idcate": 6,
+      "name": "Gym & Training",
+      "slug": "gym-training",
+      "description": "Dành cho tập luyện, gym và thể thao đa năng",
+      "image": "/img/categories/gym-training.png",
+      "is_active": true,
+      "id": "6"
+    },
+    {
+      "idcate": 7,
+      "name": "Tennis",
+      "slug": "tennis",
+      "description": "Giày và trang phục dành cho tennis",
+      "image": "/img/categories/tennis.png",
+      "is_active": true,
+      "id": "7"
+    },
+    {
+      "idcate": 8,
+      "name": "Skateboarding",
+      "slug": "skateboarding",
+      "description": "Dành cho trượt ván và phong cách streetwear",
+      "image": "/img/categories/skateboarding.png",
+      "is_active": true,
+      "id": "8"
+    },
+    {
+      "idcate": 9,
+      "name": "Golf",
+      "slug": "golf",
+      "description": "Các loại sandals và dép slide thoải mái",
+      "image": "/img/categories/sandals-slides.png",
+      "is_active": true,
+      "id": "9"
+    },
+    {
+      "idcate": 10,
+      "name": "Athletics",
+      "slug": "athletics",
+      "description": "Sản phẩm Nike cá nhân hóa theo yêu cầu",
+      "image": "/img/categories/nike-by-you.png",
+      "is_active": true,
+      "id": "10"
+    },
+    {
+      "id": "11",
+      "idcate": 11,
+      "name": "Walking",
+      "slug": "walking",
+      "description": "Phụ kiện thể thao và thời ",
+      "image": "",
+      "is_active": true
+    }
+  ]
+}
